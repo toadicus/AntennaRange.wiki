@@ -6,6 +6,8 @@ As much as toadicus would love to write patches for every part mod out there, to
 
 This page is here to serve as a repository of links to user-contributed patches.  Contributors are strongly encouraged to use github or a similar version control system to store and track the progress of their patches.  If you'd like toadicus' opinion of / advice for your patch, a post in the [forum thread](forum.kerbalspaceprogram.com/threads/56440) or a [private message](http://forum.kerbalspaceprogram.com/private.php?do=newpm&u=69534) at the KSP forums is the best way to get it.
 
+If you're just getting started with patch writing, you should read [ModuleManager's wiki](/sarbian/ModuleManager/wiki) for syntax and tools, and our [README](../blob/master/README.md).
+
 Finally, users are encouraged to curate this list.  If a patch doesn't work, please do your homework to make sure that's not your fault, then flag it as such.  If a link is broken, please attempt to contact the contributor and remove it.
 
 # Patches
