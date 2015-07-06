@@ -30,3 +30,5 @@ Tantares - Gristle
 https://docs.google.com/uc?authuser=0&id=0B1H2aTZTAn8nX3ItRTZiUTBLa1k&export=download
 
 
+# How to Edit This Page
+Sign in to GitHub. Near the top (second row of buttons) will be a "edit" button. Press it to edit.
