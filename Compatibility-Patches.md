@@ -18,7 +18,7 @@ To help keep the page readable, the format for linking a patch is as follows:
 \<link in plain text\>  
 [(optional short description)]
 
-Note the double-spaces after the first one (or two) lines.  Carats indicate placeholders and square brackets indicate optional elements -- neither should not occur in actual entries.  All patch entries should be followed by two new lines.
+Note the double-spaces after the first one (or two) lines.  Carats indicate placeholders and square brackets indicate optional elements -- neither should occur in actual entries.  All patch entries should be followed by two new lines.
 
 e.g.
 
