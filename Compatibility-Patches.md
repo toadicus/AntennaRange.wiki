@@ -29,6 +29,8 @@ https://github.com/toadicus/AntennaRange/blob/master/GameData/AntennaRange/Anten
 Tantares - Gristle  
 https://docs.google.com/uc?authuser=0&id=0B1H2aTZTAn8nX3ItRTZiUTBLa1k&export=download
 
+Antennas-Additional Antennas for both Remote Tech and Telemachus - BigFatStupidHead
+(Forum Post) http://forum.kerbalspaceprogram.com/threads/125591-1-0-2-Antennas-Additional-Antennas-for-both-Remote-Tech-and-Telemachus?p=2039439&viewfull=1#post2039439
 
 # How to Edit This Page
 Sign in to GitHub. Near the top (second row of buttons) will be a "edit" button. Press it to edit.
