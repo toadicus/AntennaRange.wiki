@@ -33,9 +33,12 @@ Antennas-Additional Antennas for both Remote Tech and Telemachus - BigFatStupidH
 
 (Forum Post) http://forum.kerbalspaceprogram.com/threads/125591?p=2039439&viewfull=1#post2039439
 
-Antennas - rasta013
-https://github.com/rasta013/Repackaged-Antennas/archive/1.0.1.zip
-Complete overhaul of Antennas balanced for integration with stock antennas.  Includes a new consolidated MM patch for both stock and OPM setups. Please remove all previous versions of Antennas before installing.  Failure to do so will result in unpredictable behavior.
+Antennas - rasta013  
+
+https://github.com/rasta013/Repackaged-Antennas/archive/1.0.1.zip  
+
+Complete overhaul of Antennas balanced for integration with stock antennas.  Includes a new consolidated MM patch for both stock and OPM setups. Please remove all previous versions of Antennas before installing.  Failure to do so will result in unpredictable behavior.  
+
 
 # How to Edit This Page
 Sign in to GitHub. Near the top (second row of buttons) will be a "edit" button. Press it to edit.
