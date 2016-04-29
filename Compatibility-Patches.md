@@ -38,6 +38,10 @@ Antennas - rasta013
 https://github.com/rasta013/Repackaged-Antennas/archive/1.0.1.zip  
 Complete overhaul of Antennas balanced for integration with stock antennas.  Includes a new consolidated MM patch for both stock and OPM setups. Please remove all previous versions of Antennas before installing.  Failure to do so will result in unpredictable behavior.  
 
+AIES Antennas - rasta013  
+
+https://www.dropbox.com/s/aoht23viqf1cnbt/AR_for_AIES%20stock%2Bopm.cfg?dl=0
+Stock+OPM config for all 10 AIES antennas.  Works well with patch for Antennas (above)  
 
 # How to Edit This Page
 Sign in to GitHub. Near the top (second row of buttons) will be a "edit" button. Press it to edit.
