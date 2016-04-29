@@ -40,7 +40,8 @@ Complete overhaul of Antennas balanced for integration with stock antennas.  Inc
 
 AIES Antennas - rasta013  
 
-https://www.dropbox.com/s/aoht23viqf1cnbt/AR_for_AIES%20stock%2Bopm.cfg?dl=0
+https://www.dropbox.com/s/aoht23viqf1cnbt/AR_for_AIES%20stock%2Bopm.cfg?dl=0  
+
 Stock+OPM config for all 10 AIES antennas.  Works well with patch for Antennas (above)  
 
 # How to Edit This Page
