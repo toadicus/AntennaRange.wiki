@@ -36,7 +36,6 @@ Antennas-Additional Antennas for both Remote Tech and Telemachus - BigFatStupidH
 Antennas - rasta013  
 
 https://github.com/rasta013/Repackaged-Antennas/archive/1.0.1.zip  
-
 Complete overhaul of Antennas balanced for integration with stock antennas.  Includes a new consolidated MM patch for both stock and OPM setups. Please remove all previous versions of Antennas before installing.  Failure to do so will result in unpredictable behavior.  
 
 
