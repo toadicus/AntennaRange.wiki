@@ -53,5 +53,11 @@ https://www.dropbox.com/s/w4f9acrdjp8su22/AR_for_ORIGAMI-0.1.0.zip?dl=0
 
 Updated the directory structure, config files, poor syntax in RT patch and included a new AR patch for these lovely, lovely models from IGNOBIL.  Patch includes configurations for both stock and OPM solar systems.
 
+ProbesPlus! - rasta013  
+https://www.dropbox.com/s/iqctued6rwjiije/AR_for_ProbesPlus-0.1.0.zip?dl=0
+
+Patch for all 7 antennas in the dev version of ProbesPlus! by akron.  Configurations for both stock and OPM solar systems are included.  If you have installed akron's release this patch is already included in the download.  Find out more or get links to the ProbesPlus! repository below:  
+http://forum.kerbalspaceprogram.com/index.php?/topic/131145-wip-coatl-aerospace-probesplus-dev-thread-v012-beta-32716/
+
 # How to Edit This Page
 Sign in to GitHub. Near the top (second row of buttons) will be a "edit" button. Press it to edit.
