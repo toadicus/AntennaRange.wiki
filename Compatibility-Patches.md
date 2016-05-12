@@ -35,17 +35,23 @@ Antennas-Additional Antennas for both Remote Tech and Telemachus - BigFatStupidH
 
 Antennas - rasta013  
 https://github.com/rasta013/Repackaged-Antennas/releases/latest 
-Complete overhaul of Antennas balanced for integration with stock antennas.  Includes a new consolidated MM patch for both stock and OPM setups. Please remove all previous versions of Antennas before installing.  Failure to do so will result in unpredictable behavior.  v1.0.2 - updated balance on stock antennas for both stock and OPM
+
+Complete overhaul of Antennas balanced for integration with stock antennas.  Includes a new consolidated MM patch for both stock and OPM solar systems. Please remove all previous versions of Antennas before installing.  Failure to do so will result in unpredictable behavior.  v1.0.2 - updated balance on stock antennas for both stock and OPM
 
 AIES Antennas - rasta013  
 https://www.dropbox.com/s/aoht23viqf1cnbt/AR_for_AIES%20stock%2Bopm.cfg?dl=0  
 
-Stock+OPM config for all 10 AIES antennas.  Works well with patch for Antennas (above)  
+Patch for all 10 AIES antennas.  Works well with patch for Antennas (above).  Includes configurations for both stock and OPM solar systems.
 
 Bluedog Design Bureau - rasta013
 https://www.dropbox.com/s/modql71cqr2f0ly/Bluedog_DB-AR-0.11.zip?dl=0
 
-Stock+OPM configs for all 17 Bluedog Design Bureau antennas/probe cores.  Includes balance changes for AR stock settings.  If you already have the complete BDB install you already have this file as it is included in the download package.
+Patch for all 17 Bluedog Design Bureau antennas/probe cores.  Includes balance changes for default AR stock antennas.  If you already have the complete BDB install you already have this file as it is included in the download package.  Configurations for both stock and OPM solar systems are included.
+
+ORIGAMI Folding Antennas - rasta013
+https://www.dropbox.com/s/w4f9acrdjp8su22/AR_for_ORIGAMI-0.1.0.zip?dl=0
+
+Updated the directory structure, config files, poor syntax in RT patch and included a new AR patch for these lovely, lovely models from IGNOBIL.  Patch includes configurations for both stock and OPM solar systems.
 
 # How to Edit This Page
 Sign in to GitHub. Near the top (second row of buttons) will be a "edit" button. Press it to edit.
