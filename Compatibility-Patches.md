@@ -34,21 +34,18 @@ Antennas-Additional Antennas for both Remote Tech and Telemachus - BigFatStupidH
 (Forum Post) http://forum.kerbalspaceprogram.com/threads/125591?p=2039439&viewfull=1#post2039439
 
 Antennas - rasta013  
-
 https://github.com/rasta013/Repackaged-Antennas/releases/latest 
 Complete overhaul of Antennas balanced for integration with stock antennas.  Includes a new consolidated MM patch for both stock and OPM setups. Please remove all previous versions of Antennas before installing.  Failure to do so will result in unpredictable behavior.  v1.0.2 - updated balance on stock antennas for both stock and OPM
 
 AIES Antennas - rasta013  
-
 https://www.dropbox.com/s/aoht23viqf1cnbt/AR_for_AIES%20stock%2Bopm.cfg?dl=0  
 
 Stock+OPM config for all 10 AIES antennas.  Works well with patch for Antennas (above)  
 
 Bluedog Design Bureau - rasta013
-
 https://www.dropbox.com/s/modql71cqr2f0ly/Bluedog_DB-AR-0.11.zip?dl=0
 
-Stock+OPM configs for all 17 Bluedog Design Bureau antennas.  Includes balance changes for AR stock settings.  If you already have the complete BDB install you already have this file as it is included in the download package.
+Stock+OPM configs for all 17 Bluedog Design Bureau antennas/probe cores.  Includes balance changes for AR stock settings.  If you already have the complete BDB install you already have this file as it is included in the download package.
 
 # How to Edit This Page
 Sign in to GitHub. Near the top (second row of buttons) will be a "edit" button. Press it to edit.
