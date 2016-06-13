@@ -39,7 +39,7 @@ https://github.com/rasta013/Repackaged-Antennas/releases/latest
 Complete overhaul of Antennas balanced for integration with stock antennas.  Includes a new consolidated MM patch for both stock and OPM solar systems. Please remove all previous versions of Antennas before installing.  Failure to do so will result in unpredictable behavior.  v1.0.2 - updated balance on stock antennas for both stock and OPM
 
 AIES Antennas - rasta013  
-https://www.dropbox.com/s/aoht23viqf1cnbt/AR_for_AIES%20stock%2Bopm.cfg?dl=0  
+https://www.dropbox.com/s/wa9nyenrju9gb4e/AR_for_AIES%20stock%2Bopm.cfg?dl=0  
 
 Patch for all 10 AIES antennas.  Works well with patch for Antennas (above).  Includes configurations for both stock and OPM solar systems.
 
